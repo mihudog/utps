@@ -1,0 +1,226 @@
+<!DOCTYPE html><html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en" data-whc_version="24.1">
+    <head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/><meta http-equiv="X-UA-Compatible" content="IE=edge"/><meta name="DC.rights.owner" content="(C) Copyright 2025"/><meta name="copyright" content="(C) Copyright 2025"/><meta name="generator" content="DITA-OT"/><meta name="DC.type" content="task"/><meta name="description" content="众所周知，联影标配的uTPS不只是一套单纯的TPS，而是一个包含PWS、RVS、OIS、QA等模块在内的生态平台，像一棵分枝发达的大榕树。对很多即将接手这套系统的用户来说，通常都要从账号管理开始入手。 在uTPS中，一个账号可以进入哪些模块，使用哪些功能，取决于这个账号拥有的权限。可定义不同的角色，为每个角色分配不同的权限，每个账号拥有的权限取决于这个账号的角色。同时也允许一个账号有多个不同角色。 ..."/><meta name="DC.relation" content="app_000.html"/><meta name="DC.relation" content="mag_f01.html"/><meta name="DC.relation" content="mag_f02.html"/><meta name="DC.format" content="HTML5"/><meta name="DC.identifier" content="app_a05"/>        
+      <title>怎样管理用户权限和账号</title><!--  Generated with Oxygen version 24.1, build number 2022041502.  --><meta name="wh-path2root" content=""/><meta name="wh-toc-id" content="app_a05-d1349e1620"/><meta name="wh-source-relpath" content="../../WEB版重构文档/OxygenFile/app_a05.xml"/><meta name="wh-out-relpath" content="app_a05.html"/>
+    <!-- Latest compiled and minified Bootstrap CSS -->
+    <link rel="stylesheet" type="text/css" href="./oxygen-webhelp/lib/bootstrap/css/bootstrap.min.css"/>
+    
+    <link rel="stylesheet" href="./oxygen-webhelp/lib/jquery-ui/jquery-ui.min.css"/>
+    
+    <!-- Template default styles  -->
+    <link rel="stylesheet" type="text/css" href="./oxygen-webhelp/app/topic-page.css?buildId=2022041502"/>
+    
+    
+    <script src="./oxygen-webhelp/lib/jquery/jquery-3.5.1.min.js"></script>
+    
+    <script data-main="./oxygen-webhelp/app/topic-page.js" src="./oxygen-webhelp/lib/requirejs/require.js"></script>
+<link rel="stylesheet" type="text/css" href="oxygen-webhelp/template/oxygen.css?buildId=2022041502"/><link rel="stylesheet" type="text/css" href="oxygen-webhelp/template/notes.css?buildId=2022041502"/></head>
+
+    <body id="app_a05" class="wh_topic_page frmBody">
+        <a href="#wh_topic_body" class="sr-only sr-only-focusable">
+            Jump to main content
+        </a>
+        
+        
+        
+        
+        <header class="navbar navbar-default wh_header">
+    <div class="container-fluid">
+        <div class="wh_header_flex_container navbar-nav navbar-expand-md navbar-dark">
+            <div class="wh_logo_and_publication_title_container">
+                <div class="wh_logo_and_publication_title">
+                    
+                    <a href="index.html" class=" wh_logo d-none d-sm-block "><img src="Logo.png" alt="Web-Help"/></a>
+                    <div class=" wh_publication_title "><a href="index.html"><span class="title">Web-Help</span></a></div>
+                    
+                </div>
+                
+                <button type="button" data-target="#wh_top_menu_and_indexterms_link" id="wh_menu_mobile_button" data-toggle="collapse" class="navbar-toggler collapsed wh_toggle_button" aria-expanded="false" aria-label="Toggle menu" aria-controls="wh_top_menu_and_indexterms_link">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+            </div>
+
+            <div class="wh_top_menu_and_indexterms_link collapse navbar-collapse" id="wh_top_menu_and_indexterms_link">
+                
+                <nav class=" wh_top_menu " aria-label="Menu Container"><ul role="menubar" aria-label="Menu"><li role="menuitem" aria-haspopup="true" aria-expanded="false" class="has-children"><span id="v00-d1349e11-mi" data-tocid="v00-d1349e11" data-state="not-ready" class=" topicref " data-id="v00"><span class="title"><a href="v00.html">短视频指南</a></span></span></li><li role="menuitem" aria-haspopup="true" aria-expanded="false" class="has-children"><span id="ois_a00-d1349e301-mi" data-tocid="ois_a00-d1349e301" data-state="not-ready" class=" topicref " data-id="ois_a00"><span class="title"><a href="ois_a00.html">系统登录</a></span></span></li><li role="menuitem" aria-haspopup="true" aria-expanded="false" class="has-children"><span id="ois_b00-d1349e397-mi" data-tocid="ois_b00-d1349e397" data-state="not-ready" class=" topicref " data-id="ois_b00"><span class="title"><a href="ois_b00.html">DICOM导入导出</a></span></span></li><li role="menuitem" aria-haspopup="true" aria-expanded="false" class="has-children"><span id="ois_000-d1349e483-mi" data-tocid="ois_000-d1349e483" data-state="not-ready" class=" topicref " data-id="ois_000"><span class="title"><a href="ois_000.html">OIS系统工作流程</a></span></span></li><li role="menuitem" aria-haspopup="true" aria-expanded="false" class="has-children"><span id="app_a02-d1349e761-mi" data-tocid="app_a02-d1349e761" data-state="not-ready" class=" topicref " data-id="app_a02"><span class="title"><a href="app_a02.html">勾画工作流</a></span></span></li><li role="menuitem" aria-haspopup="true" aria-expanded="false" class="has-children"><span id="app_a02-d1349e947-mi" data-tocid="app_a02-d1349e947" data-state="not-ready" class=" topicref " data-id="app_a02"><span class="title"><a href="app_a04.html">图像融合工作流</a></span></span></li><li role="menuitem" aria-haspopup="true" aria-expanded="false" class="has-children"><span id="app_a02-d1349e1114-mi" data-tocid="app_a02-d1349e1114" data-state="not-ready" class=" topicref " data-id="app_a02"><span class="title"><a href="app_a03.html">计划设计工作流</a></span></span></li><li role="menuitem" aria-haspopup="true" aria-expanded="false" class="has-children"><span id="tps_e00-d1349e1368-mi" data-tocid="tps_e00-d1349e1368" data-state="not-ready" class=" topicref " data-id="tps_e00"><span class="title"><a href="tps_e00.html">计划评估</a></span></span></li><li role="menuitem" aria-haspopup="true" aria-expanded="false" class="has-children"><span id="tds_b00-d1349e1485-mi" data-tocid="tds_b00-d1349e1485" data-state="not-ready" class=" topicref " data-id="tds_b00"><span class="title"><a href="tds_i00.html">计划QA</a></span></span></li><li role="menuitem" aria-haspopup="true" aria-expanded="false" class="has-children"><span id="rvs_a00-d1349e1537-mi" data-tocid="rvs_a00-d1349e1537" data-state="not-ready" class=" topicref " data-id="rvs_a00"><span class="title"><a href="rvs_a00.html">RVS系统</a></span></span></li><li role="menuitem" aria-haspopup="true" aria-expanded="false" class="has-children"><span id="app_000-d1349e1612-mi" data-tocid="app_000-d1349e1612" data-state="not-ready" class=" topicref " data-id="app_000"><span class="title"><a href="app_000.html">使用技巧</a></span></span></li><li role="menuitem"><span id="tools-d1349e1661-mi" data-tocid="tools-d1349e1661" data-state="leaf" class=" topicref " data-id="tools"><span class="title"><a href="tools.html">工具和文档</a></span></span></li></ul></nav>
+                
+                
+            </div>
+        </div>
+    </div>
+</header>
+        
+        
+         
+        
+        <div class=" wh_search_input navbar-form wh_topic_page_search search " role="form">
+            
+            
+            
+            <form id="searchForm" method="get" role="search" action="search.html"><div><input type="search" placeholder="Search " class="wh_search_textfield" id="textToSearch" name="searchQuery" aria-label="Search query" required="required"/><button type="submit" class="wh_search_button" aria-label="Search"><span class="search_input_text">Search</span></button></div></form>
+            
+            
+            
+        </div>
+        
+        <div class="container-fluid" id="wh_topic_container">
+            <div class="row">
+
+                <nav class="wh_tools d-print-none navbar-expand-md" aria-label="Tools">
+                    
+                    <div data-tooltip-position="bottom" class=" wh_breadcrumb "><ol class="d-print-none"><li><span class="home"><a href="index.html"><span>Home</span></a></span></li><li><div class="topicref" data-id="app_000"><div class="title"><a href="app_000.html">使用技巧</a></div></div></li><li class="active"><div class="topicref" data-id="app_a05"><div class="title"><a href="app_a05.html">怎样管理用户权限和账号</a><div class="wh-tooltip"><p class="shortdesc"></p></div></div></div></li></ol></div>
+                    
+                    
+                    
+                    <div class="wh_right_tools">
+                        <button class="wh_hide_highlight" aria-label="Toggle search highlights" title="Toggle search highlights"></button>
+                        <button class="webhelp_expand_collapse_sections" data-next-state="collapsed" aria-label="Collapse sections" title="Collapse sections"></button>
+                        
+                        
+                        
+                        
+                        <div class=" wh_print_link print d-none d-md-inline-block "><button onClick="window.print()" title="Print this page" aria-label="Print this page"></button></div>
+                        
+                        <button type="button" id="wh_toc_button" class="custom-toggler navbar-toggler collapsed wh_toggle_button navbar-light" aria-expanded="false" aria-label="Toggle publishing table of content" aria-controls="wh_publication_toc">
+                            <span class="navbar-toggler-icon"></span>
+                        </button>
+                    </div>
+                    
+                </nav>
+            </div>
+            
+            
+            
+            
+            <div class="wh_content_area">
+                <div class="row">
+                    
+                        <nav id="wh_publication_toc" class="col-lg-3 col-md-3 col-sm-12 d-md-block d-none d-print-none" aria-label="Table of Contents Container">
+                            <div id="wh_publication_toc_content">
+		                        
+                            	<div class=" wh_publication_toc " data-tooltip-position="right"><span class="expand-button-action-labels"><span id="button-expand-action" role="button" aria-label="Expand"></span><span id="button-collapse-action" role="button" aria-label="Collapse"></span><span id="button-pending-action" role="button" aria-label="Pending"></span></span><ul role="tree" aria-label="Table of Contents"><li role="treeitem" aria-expanded="true"><div data-tocid="app_000-d1349e1612" class="topicref" data-id="app_000" data-state="expanded"><span role="button" tabindex="0" aria-labelledby="button-collapse-action app_000-d1349e1612-link" class="wh-expand-btn"></span><div class="title"><a href="app_000.html" id="app_000-d1349e1612-link">使用技巧</a></div></div><ul role="group" class="navbar-nav nav-list"><li role="treeitem" class="active"><div data-tocid="app_a05-d1349e1620" class="topicref" data-id="app_a05" data-state="leaf"><span role="button" class="wh-expand-btn"></span><div class="title"><a href="app_a05.html" id="app_a05-d1349e1620-link">怎样管理用户权限和账号</a><div class="wh-tooltip"><p class="shortdesc"></p></div></div></div></li><li role="treeitem"><div data-tocid="app_a06-d1349e1630" class="topicref" data-id="app_a06" data-state="leaf"><span role="button" class="wh-expand-btn"></span><div class="title"><a href="app_a06.html" id="app_a06-d1349e1630-link">uTPS系统如何停用或删除账号</a><div class="wh-tooltip"><p class="shortdesc"></p></div></div></div></li><li role="treeitem"><div data-tocid="app_a07-d1349e1640" class="topicref" data-id="app_a07" data-state="leaf"><span role="button" class="wh-expand-btn"></span><div class="title"><a href="app_a07.html" id="app_a07-d1349e1640-link">uTPS中的勾画管家--智能分割</a><div class="wh-tooltip"><p class="shortdesc"></p></div></div></div></li><li role="treeitem"><div data-tocid="app_a08-d1349e1650" class="topicref" data-id="app_a08" data-state="leaf"><span role="button" class="wh-expand-btn"></span><div class="title"><a href="app_a08.html" id="app_a08-d1349e1650-link">用带“钩子”的模板来快速生成ROI</a><div class="wh-tooltip"><p class="shortdesc"></p></div></div></div></li></ul></li></ul></div>
+		                        
+                            </div>
+                        </nav>
+                    
+                    
+                    <div class="col-lg-9 col-md-9 col-sm-12" id="wh_topic_body">
+                        <button id="wh_close_publication_toc_button" class="close-toc-button d-none" aria-label="Toggle publishing table of content" aria-controls="wh_publication_toc" aria-expanded="true">
+                            <span class="close-toc-icon-container">
+                                <span class="close-toc-icon"></span>     
+                            </span>
+                        </button>
+                        
+                        
+                        <div class=" wh_topic_content body "><main role="main"><article role="article" aria-labelledby="ariaid-title1">
+    <h1 class="- topic/title title topictitle1" id="ariaid-title1">怎样管理用户权限和账号</h1>
+    
+    <div class="- topic/body task/taskbody body taskbody"><p class="- topic/shortdesc shortdesc"></p>
+        <section class="- topic/section task/context section context">
+            <p class="- topic/p p">众所周知，联影标配的uTPS不只是一套单纯的TPS，而是一个包含PWS、RVS、OIS、QA等模块在内的生态平台，像一棵分枝发达的大榕树。对很多即将接手这套系统的用户来说，通常都要从账号管理开始入手。</p>
+            <p class="- topic/p p">在uTPS中，一个账号可以进入哪些模块，使用哪些功能，取决于这个账号拥有的权限。可定义不同的角色，为每个角色分配不同的权限，每个账号拥有的权限取决于这个账号的角色。同时也允许一个账号有多个不同角色。</p>
+        </section>
+        <section class="- topic/ol task/steps ol steps"><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
+                <span class="- topic/ph task/cmd ph cmd"><strong class="+ topic/ph hi-d/b ph b">怎样进入账号权限管理界面?</strong></span>
+                <div class="- topic/itemgroup task/info itemgroup info">在登陆页面的右上角点“配置”，用superadmin账号登录到配置页面。</div>
+                <div class="- topic/itemgroup task/info itemgroup info"><img class="- topic/image image" id="app_a05__image_udg_t1q_3gc" src="%E4%B8%B4%E5%BA%8A%E8%B7%AF%E5%BE%84/%E4%BD%BF%E7%94%A8%E6%8A%80%E5%B7%A7/%E6%80%8E%E6%A0%B7%E7%AE%A1%E7%90%86%E7%94%A8%E6%88%B7%E6%9D%83%E9%99%90%E5%92%8C%E8%B4%A6%E5%8F%B7/1.%E9%85%8D%E7%BD%AE%E5%85%A5%E5%8F%A3%E7%99%BB%E5%BD%95.PNG"/></div>
+            </li><li class="- topic/li task/step li step">
+                <span class="- topic/ph task/cmd ph cmd"><strong class="+ topic/ph hi-d/b ph b">怎样查找用户所属的角色?</strong></span>
+                <div class="- topic/itemgroup task/info itemgroup info">在“用户管理”中，通过姓名或账号等搜索项查找账号，角色栏里显示的即是账号所属的角色。</div>
+                <div class="- topic/itemgroup task/info itemgroup info">
+                    <p class="- topic/p p">怎样查看所属角色有哪些权限?</p>
+                </div>
+                <div class="- topic/itemgroup task/info itemgroup info"><img class="- topic/image image" id="app_a05__image_lk2_w1q_3gc" src="%E4%B8%B4%E5%BA%8A%E8%B7%AF%E5%BE%84/%E4%BD%BF%E7%94%A8%E6%8A%80%E5%B7%A7/%E6%80%8E%E6%A0%B7%E7%AE%A1%E7%90%86%E7%94%A8%E6%88%B7%E6%9D%83%E9%99%90%E5%92%8C%E8%B4%A6%E5%8F%B7/2%E6%9F%A5%E6%89%BE%E8%A7%92%E8%89%B2.PNG"/></div>
+            </li><li class="- topic/li task/step li step">
+                <span class="- topic/ph task/cmd ph cmd"><strong class="+ topic/ph hi-d/b ph b">怎样查看所属角色有哪些权限?</strong></span>
+                <div class="- topic/itemgroup task/info itemgroup info">在“角色权限管理”中选择角色，打勾项即是这个角色拥有的权限。权限分为EMR和TDA两大类，EMR是PWS、TPS、RVS、OIS等所有子模块的权限，TDA是加速器控制程序的权限。</div>
+                <div class="- topic/itemgroup task/info itemgroup info"><img class="- topic/image image" id="app_a05__image_ad3_z1q_3gc" src="%E4%B8%B4%E5%BA%8A%E8%B7%AF%E5%BE%84/%E4%BD%BF%E7%94%A8%E6%8A%80%E5%B7%A7/%E6%80%8E%E6%A0%B7%E7%AE%A1%E7%90%86%E7%94%A8%E6%88%B7%E6%9D%83%E9%99%90%E5%92%8C%E8%B4%A6%E5%8F%B7/3.%E6%9F%A5%E6%89%BE%E6%9D%83%E9%99%90.PNG"/></div>
+            </li><li class="- topic/li task/step li step">
+                <span class="- topic/ph task/cmd ph cmd"><strong class="+ topic/ph hi-d/b ph b">在“组织机构”里点击 “+”， 选择“新增组织机构”，输入机构的信息。</strong></span>
+                <div class="- topic/itemgroup task/info itemgroup info"><img class="- topic/image image" id="app_a05__image_e4z_kbq_3gc" src="%E4%B8%B4%E5%BA%8A%E8%B7%AF%E5%BE%84/%E4%BD%BF%E7%94%A8%E6%8A%80%E5%B7%A7/%E6%80%8E%E6%A0%B7%E7%AE%A1%E7%90%86%E7%94%A8%E6%88%B7%E6%9D%83%E9%99%90%E5%92%8C%E8%B4%A6%E5%8F%B7/4.%E6%96%B0%E5%A2%9E%E7%BB%84%E7%BB%87%E6%9C%BA%E6%9E%841.PNG"/></div>
+                <div class="- topic/itemgroup task/info itemgroup info"><img class="- topic/image image" id="app_a05__image_orl_lbq_3gc" src="%E4%B8%B4%E5%BA%8A%E8%B7%AF%E5%BE%84/%E4%BD%BF%E7%94%A8%E6%8A%80%E5%B7%A7/%E6%80%8E%E6%A0%B7%E7%AE%A1%E7%90%86%E7%94%A8%E6%88%B7%E6%9D%83%E9%99%90%E5%92%8C%E8%B4%A6%E5%8F%B7/4.%E6%96%B0%E5%A2%9E%E7%BB%84%E7%BB%87%E6%9C%BA%E6%9E%842.PNG"/></div>
+                <div class="- topic/itemgroup task/info itemgroup info">选择“新增子节点”，选择组织机构，在节点类型里选择治疗点，输入名称，保存。</div>
+                <div class="- topic/itemgroup task/info itemgroup info"><img class="- topic/image image" id="app_a05__image_rws_4bq_3gc" src="%E4%B8%B4%E5%BA%8A%E8%B7%AF%E5%BE%84/%E4%BD%BF%E7%94%A8%E6%8A%80%E5%B7%A7/%E6%80%8E%E6%A0%B7%E7%AE%A1%E7%90%86%E7%94%A8%E6%88%B7%E6%9D%83%E9%99%90%E5%92%8C%E8%B4%A6%E5%8F%B7/4.%E6%96%B0%E5%A2%9E%E6%B2%BB%E7%96%97%E7%82%B91.PNG"/></div>
+                <div class="- topic/itemgroup task/info itemgroup info"><img class="- topic/image image" id="app_a05__image_os4_pbq_3gc" src="%E4%B8%B4%E5%BA%8A%E8%B7%AF%E5%BE%84/%E4%BD%BF%E7%94%A8%E6%8A%80%E5%B7%A7/%E6%80%8E%E6%A0%B7%E7%AE%A1%E7%90%86%E7%94%A8%E6%88%B7%E6%9D%83%E9%99%90%E5%92%8C%E8%B4%A6%E5%8F%B7/4.%E6%96%B0%E5%A2%9E%E6%B2%BB%E7%96%97%E7%82%B92.PNG"/></div>
+            </li><li class="- topic/li task/step li step">
+                <span class="- topic/ph task/cmd ph cmd"><strong class="+ topic/ph hi-d/b ph b">怎样创建角色并分配权限?</strong></span>
+                <div class="- topic/itemgroup task/info itemgroup info">在“角色权限管理”里新增角色，分别从 EMR 和 TDA
+                    两个模块右侧勾选该角色所需的权限后保存。若需要对该角色权限进行修改，只需在该界面勾选和取消勾选后保存即可。</div>
+                <div class="- topic/itemgroup task/info itemgroup info"><img class="- topic/image image" id="app_a05__image_dyj_sbq_3gc" src="%E4%B8%B4%E5%BA%8A%E8%B7%AF%E5%BE%84/%E4%BD%BF%E7%94%A8%E6%8A%80%E5%B7%A7/%E6%80%8E%E6%A0%B7%E7%AE%A1%E7%90%86%E7%94%A8%E6%88%B7%E6%9D%83%E9%99%90%E5%92%8C%E8%B4%A6%E5%8F%B7/5.%E5%88%86%E9%85%8D%E6%9D%83%E9%99%90.PNG"/></div>
+            </li><li class="- topic/li task/step li step">
+                <span class="- topic/ph task/cmd ph cmd">怎样创建用户?</span>
+                <div class="- topic/itemgroup task/info itemgroup info">在创建用户前需要先创建组织机构和角色。在“用户管理”里点击新增，填入必要的信息后确定。新增用户的必填项可在用户管理中设置。</div>
+                <div class="- topic/itemgroup task/info itemgroup info"><img class="- topic/image image" id="app_a05__image_mkm_5bq_3gc" src="%E4%B8%B4%E5%BA%8A%E8%B7%AF%E5%BE%84/%E4%BD%BF%E7%94%A8%E6%8A%80%E5%B7%A7/%E6%80%8E%E6%A0%B7%E7%AE%A1%E7%90%86%E7%94%A8%E6%88%B7%E6%9D%83%E9%99%90%E5%92%8C%E8%B4%A6%E5%8F%B7/6.%E6%96%B0%E5%A2%9E%E7%94%A8%E6%88%B7.PNG"/></div>
+                <div class="- topic/itemgroup task/info itemgroup info"><img class="- topic/image image" id="app_a05__image_bvk_vbq_3gc" src="%E4%B8%B4%E5%BA%8A%E8%B7%AF%E5%BE%84/%E4%BD%BF%E7%94%A8%E6%8A%80%E5%B7%A7/%E6%80%8E%E6%A0%B7%E7%AE%A1%E7%90%86%E7%94%A8%E6%88%B7%E6%9D%83%E9%99%90%E5%92%8C%E8%B4%A6%E5%8F%B7/6.%E6%96%B0%E5%A2%9E%E7%94%A8%E6%88%B72.PNG"/></div>
+                <div class="- topic/itemgroup task/info itemgroup info"><img class="- topic/image image" id="app_a05__image_w4r_wbq_3gc" src="%E4%B8%B4%E5%BA%8A%E8%B7%AF%E5%BE%84/%E4%BD%BF%E7%94%A8%E6%8A%80%E5%B7%A7/%E6%80%8E%E6%A0%B7%E7%AE%A1%E7%90%86%E7%94%A8%E6%88%B7%E6%9D%83%E9%99%90%E5%92%8C%E8%B4%A6%E5%8F%B7/6.%E6%96%B0%E5%A2%9E%E7%94%A8%E6%88%B7%E5%BF%85%E5%A1%AB%E9%A1%B9%E8%AE%BE%E7%BD%AE.png"/></div>
+                <div class="- topic/itemgroup task/info itemgroup info">
+                    <div class="- topic/note note note note_note" id="app_a05__note_mmt_gcq_3gc" data-ofbid="app_a05__note_mmt_gcq_3gc"><span class="note__title">Note:</span> 当打开数据隔离功能时，职位应设为必填项。</div>
+                </div>
+            </li><li class="- topic/li task/step li step">
+                <span class="- topic/ph task/cmd ph cmd"><strong class="+ topic/ph hi-d/b ph b">怎样打开数据隔离？</strong></span>
+                <div class="- topic/itemgroup task/info itemgroup info">在登陆界面右上角切换到配置页面，使用superadmin账号登陆配置页面。打开系统设置，安全管理。</div>
+                <div class="- topic/itemgroup task/info itemgroup info"><img class="- topic/image image" id="app_a05__image_dxj_mcq_3gc" src="%E4%B8%B4%E5%BA%8A%E8%B7%AF%E5%BE%84/%E4%BD%BF%E7%94%A8%E6%8A%80%E5%B7%A7/%E6%80%8E%E6%A0%B7%E7%AE%A1%E7%90%86%E7%94%A8%E6%88%B7%E6%9D%83%E9%99%90%E5%92%8C%E8%B4%A6%E5%8F%B7/7.%E6%95%B0%E6%8D%AE%E9%9A%94%E7%A6%BB.png"/></div>
+                <div class="- topic/itemgroup task/info itemgroup info"> 系统有两种数据隔离方式。</div>
+                <ol type="a" class="- topic/ol task/substeps ol substeps" id="app_a05__substeps_jf4_rcq_3gc" data-ofbid="app_a05__substeps_jf4_rcq_3gc">
+                    <li class="- topic/li task/substep li substep substepexpand">
+                        <span class="- topic/ph task/cmd ph cmd">
+                            <strong class="+ topic/ph hi-d/b ph b">基于医生隔离</strong>：系统会按照所关联的主管（或主诊）医生来实现数据隔离。当给一个病例指定主管（或主诊）医生时，该病例只能被该主管/主诊医生（以及与该医生在同一组的账号）可见。如果没有填写主管/主诊医生，该病例可被所有账号可见。</span>
+                        <div class="- topic/itemgroup task/info itemgroup info"><img class="- topic/image image" id="app_a05__image_htn_5cq_3gc" src="%E4%B8%B4%E5%BA%8A%E8%B7%AF%E5%BE%84/%E4%BD%BF%E7%94%A8%E6%8A%80%E5%B7%A7/%E6%80%8E%E6%A0%B7%E7%AE%A1%E7%90%86%E7%94%A8%E6%88%B7%E6%9D%83%E9%99%90%E5%92%8C%E8%B4%A6%E5%8F%B7/7.%E5%9F%BA%E4%BA%8E%E5%8C%BB%E7%94%9F%E9%9A%94%E7%A6%BB.png"/></div>
+                    </li>
+                    <li class="- topic/li task/substep li substep substepexpand">
+                        <span class="- topic/ph task/cmd ph cmd">
+                            <strong class="+ topic/ph hi-d/b ph b">基于组织机构隔离</strong>：病例中有个字段叫"登记点"，登记点关联的是组织机构中的治疗点，系统会按照治疗点所在的组织机构来隔离数据。当病例被关联到某个治疗点时，只有同样关联了该治疗点所在组织机构的账号才能看到这个病例。</span>
+                        <div class="- topic/itemgroup task/info itemgroup info"><img class="- topic/image image" id="app_a05__image_sj3_xcq_3gc" src="%E4%B8%B4%E5%BA%8A%E8%B7%AF%E5%BE%84/%E4%BD%BF%E7%94%A8%E6%8A%80%E5%B7%A7/%E6%80%8E%E6%A0%B7%E7%AE%A1%E7%90%86%E7%94%A8%E6%88%B7%E6%9D%83%E9%99%90%E5%92%8C%E8%B4%A6%E5%8F%B7/7.%E5%9F%BA%E4%BA%8E%E7%BB%84%E7%BB%87%E6%9C%BA%E6%9E%84%E9%9A%94%E7%A6%BB1.png"/></div>
+                        <div class="- topic/itemgroup task/info itemgroup info"><img class="- topic/image image" id="app_a05__image_ppn_ycq_3gc" src="%E4%B8%B4%E5%BA%8A%E8%B7%AF%E5%BE%84/%E4%BD%BF%E7%94%A8%E6%8A%80%E5%B7%A7/%E6%80%8E%E6%A0%B7%E7%AE%A1%E7%90%86%E7%94%A8%E6%88%B7%E6%9D%83%E9%99%90%E5%92%8C%E8%B4%A6%E5%8F%B7/7.%E5%9F%BA%E4%BA%8E%E7%BB%84%E7%BB%87%E6%9C%BA%E6%9E%84%E9%9A%94%E7%A6%BB2.png"/></div>
+                    </li>
+                </ol>
+                <div class="- topic/itemgroup task/info itemgroup info"><strong class="+ topic/ph hi-d/b ph b">
+                    怎样无视数据隔离，看到所有权限？</strong>可单独设置一个角色，在角色权限里找到数据中心，把“VIP通道”勾上。这时候使用该角色的账号可无视数据隔离，能看到系统中的所有病例。</div>
+                <div class="- topic/itemgroup task/info itemgroup info"><img class="- topic/image image" id="app_a05__image_ssv_1dq_3gc" src="%E4%B8%B4%E5%BA%8A%E8%B7%AF%E5%BE%84/%E4%BD%BF%E7%94%A8%E6%8A%80%E5%B7%A7/%E6%80%8E%E6%A0%B7%E7%AE%A1%E7%90%86%E7%94%A8%E6%88%B7%E6%9D%83%E9%99%90%E5%92%8C%E8%B4%A6%E5%8F%B7/7.%E6%97%A0%E8%A7%86%E6%95%B0%E6%8D%AE%E9%9A%94%E7%A6%BB.png"/></div>
+            </li><li class="- topic/li task/step li step">
+                <span class="- topic/ph task/cmd ph cmd"><strong class="+ topic/ph hi-d/b ph b">批量创建账号</strong>：如果员工人数较多，可批量添加。</span>
+                <div class="- topic/itemgroup task/info itemgroup info">
+                    批量新增：下载excel模板，按模板内的字段要求填写账号信息，再将excel表格导入即可。必填字段与新增用户窗口里带红色*的字段一致，需要填写，非必填字段允许空着。</div>
+                <div class="- topic/itemgroup task/info itemgroup info"><img class="- topic/image image" id="app_a05__image_efn_2dq_3gc" src="%E4%B8%B4%E5%BA%8A%E8%B7%AF%E5%BE%84/%E4%BD%BF%E7%94%A8%E6%8A%80%E5%B7%A7/%E6%80%8E%E6%A0%B7%E7%AE%A1%E7%90%86%E7%94%A8%E6%88%B7%E6%9D%83%E9%99%90%E5%92%8C%E8%B4%A6%E5%8F%B7/6.%E6%89%B9%E9%87%8F%E6%96%B0%E5%A2%9E.png"/></div>
+            </li><li class="- topic/li task/step li step">
+                <span class="- topic/ph task/cmd ph cmd"><strong class="+ topic/ph hi-d/b ph b">忘记了密码怎么办</strong></span>
+                <div class="- topic/itemgroup task/info itemgroup info">超级管理员账号无法修改用户账号信息，如果忘记密码可以将该用户的密码重置。在“用户管理”里选中用户账号，点击“密码重置”，输入管理员的账号密码，该账号的密码会被重置为默认值。</div>
+                <div class="- topic/itemgroup task/info itemgroup info"><img class="- topic/image image" id="app_a05__image_lbf_hdq_3gc" src="%E4%B8%B4%E5%BA%8A%E8%B7%AF%E5%BE%84/%E4%BD%BF%E7%94%A8%E6%8A%80%E5%B7%A7/%E6%80%8E%E6%A0%B7%E7%AE%A1%E7%90%86%E7%94%A8%E6%88%B7%E6%9D%83%E9%99%90%E5%92%8C%E8%B4%A6%E5%8F%B7/9.%E5%AF%86%E7%A0%81%E9%87%8D%E7%BD%AE.png"/></div>
+                <div class="- topic/itemgroup task/info itemgroup info"><img class="- topic/image image" id="app_a05__image_uvr_hdq_3gc" src="%E4%B8%B4%E5%BA%8A%E8%B7%AF%E5%BE%84/%E4%BD%BF%E7%94%A8%E6%8A%80%E5%B7%A7/%E6%80%8E%E6%A0%B7%E7%AE%A1%E7%90%86%E7%94%A8%E6%88%B7%E6%9D%83%E9%99%90%E5%92%8C%E8%B4%A6%E5%8F%B7/9.%E5%AF%86%E7%A0%81%E9%87%8D%E7%BD%AE2.png"/></div>
+            </li></ol></section>
+    </div>
+    
+</article></main></div>
+                        
+                        
+                        <div class=" wh_related_links d-print-none "><nav aria-label="Related Links" role="navigation" class="- topic/related-links related-links"><div class="- topic/linklist linklist relinfo"><strong>Related information</strong><ul class="linklist related_link"><li class="linklist"><a class="navheader_parent_path" href="mag_f01.html" title="添加角色">添加角色</a></li><li class="linklist"><a class="navheader_parent_path" href="mag_f02.html" title="编辑权限">编辑权限</a></li></ul></div></nav></div>
+                        
+                        
+                        
+                    </div>
+                    
+                </div>
+            </div>
+            
+            
+            
+        </div> 
+        <footer class="navbar navbar-default wh_footer">
+  <div class=" footer-container mx-auto ">
+    本文档不可替代用户手册，由于版本和配置的差异可能存在与本文档描述不符的情况。本文档所涉及内容并非联影的承诺，可随时更改，恕不另行通知。由于描述性偏颇或使用本文档发生的附带损失，联影概不承担任何责任。
+  </div>
+</footer>
+        
+        <div id="go2top" class="d-print-none">
+            <span class="oxy-icon oxy-icon-up"></span>
+        </div>
+        
+        <div id="modal_img_large" class="modal">
+            <span class="close oxy-icon oxy-icon-remove"></span>
+            <div id="modal_img_container"></div>
+            <div id="caption"></div>
+        </div>
+        
+        
+        
+    </body>
+</html>
